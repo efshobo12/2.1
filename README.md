@@ -1,4 +1,4 @@
-# 2.1
+# 2.1/2.2
 # Running these scripts in Visual Studio Code
 
 ## One-time setup
